@@ -7,7 +7,7 @@ We like to teach and would love to teach your child. We may be little but are fu
 ### How old are you?
 Our teachers are 10, and 11. Sure they may be young but they still are great tutors!
 ### How much do you charge?
-During this tough time we have made ourselves free but later we will move up our price.
+Depends on how many classes you take. If you take one with the whole group it will be free, but if you do one with the group and one by yourself you will pay $2 per class.
 ### What subjects do you teach?
 We teach all subjects in the grades K-3.
 ### Is this face to face?
