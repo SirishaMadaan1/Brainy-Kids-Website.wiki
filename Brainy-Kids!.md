@@ -1,6 +1,6 @@
 # Welcome to the Brainy Kids Website!
 ###  Where we make learning fun!
-Here we teach young children in the grades K-3 to be as smart as kids in higher grades!
+Here we teach young children in the grades K-4 to be as smart as kids in higher grades!
 ## A little about us
 We like to teach and would love to teach your child. We may be little but are full of power to teach!
 ## Q&A
